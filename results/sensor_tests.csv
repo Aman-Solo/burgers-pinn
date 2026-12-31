@@ -1,0 +1,9 @@
+case,seed 1,seed 2,seed 42,average
+known 0.05 hand,99.24,98.15,97.97,98.45
+known 0.05 auto,99.14,99.26,99.49,99.3
+known 0.3 hand,96.54,94.76,93.84,95.05
+known 0.3 auto,98.99,98.89,99.55,99.14
+known broken one,98.69,98.8,98.8,98.76
+known broken each,98.79,99.43,99.61,99.28
+unknown 0.05 hand,73.6,76.67,75.21,75.16
+unknown 0.05 auto,66.9,61.61,84.77,71.09
